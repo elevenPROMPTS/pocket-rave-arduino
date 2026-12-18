@@ -7,8 +7,8 @@ A small Arduino project that creates a light show with a common-cathode RGB LED.
 - `src/main.cpp` — C++ source code for PlatformIO.
 - `arduino/PocketRaveArduino/PocketRaveArduino.ino` — The same program, ready to open in Arduino IDE.
 - `platformio.ini` — PlatformIO settings for an Arduino Uno.
-- `proteus/Pocket Rave Arduino.pdsprj` — Proteus project containing the circuit schematic.
-- `images/proteus-simulation.png` — Screenshot of the circuit running in Proteus.
+- `Pocket Rave Arduino.pdsprj` — Proteus project containing the circuit schematic.
+- `Screenshot 2026-12-18 121040.png` — Screenshot of the circuit running in Proteus.
 
 ## Parts
 
