@@ -1,0 +1,14 @@
+.pio/
+build/
+**/build/
+*.elf
+*.eep
+*.hex
+*.bin
+Project Backups/
+*.pdsbak
+*.autosave
+*.tmp
+.vscode/
+.DS_Store
+Thumbs.db
