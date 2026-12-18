@@ -44,4 +44,4 @@ The strobe flashes white. Skip that mode if flashing lights may be unsafe for an
 
 ## Simulation screenshot
 
-![Proteus simulation](images/proteus-simulation.png)
+![Proteus circuit](Screenshot%202026-12-18%20121040.png)
