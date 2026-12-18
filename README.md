@@ -35,7 +35,7 @@ A small Arduino project that creates a light show with a common-cathode RGB LED.
 
 1. Open `arduino/PocketRaveArduino/PocketRaveArduino.ino` in Arduino IDE.
 2. Select **Arduino Uno** and choose **Sketch → Export Compiled Binary**.
-3. In Proteus, open `proteus/Pocket Rave Arduino.pdsprj`.
+3. In Proteus, open `Pocket Rave Arduino.pdsprj`.
 4. Set the ATmega328P **Program File** to the generated `.hex` file without `with_bootloader` in its name.
 5. Set the ATmega328P clock to **16 MHz** and start the simulation.
 6. Press and release the button to change effects.
